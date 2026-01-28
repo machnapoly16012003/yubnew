@@ -1,0 +1,13 @@
+.header_nav{
+    width: 65px;
+    height: 65px;
+}
+.logo__yub{
+    width: 65px;
+    height: 65px;
+}
+ @media (max-width: 768px) {
+    .hero__heading {
+        font-size: 60px !important ; 
+    }
+}

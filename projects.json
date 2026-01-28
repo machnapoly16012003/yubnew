@@ -1,0 +1,2039 @@
+[{
+    "id": 626,
+    "date": "2025-12-17T01:28:16",
+    "date_gmt": "2025-12-17T01:28:16",
+   
+    "modified": "2025-12-17T01:28:16",
+    "modified_gmt": "2025-12-17T01:28:16",
+    
+   
+    
+    "title": {
+        "rendered": "Quietly Watching Over Home"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-626", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "label": "SAFETY"
+        } ],
+        "projectLink": "https:\/\/tower-production-35c9.up.railway.app",
+        "image": {
+            "ID": 636,
+            "id": 636,
+            "title": "Home",
+            "filename": "Home.png",
+            "filesize": 3667767,
+            "url": "https://i.ibb.co/twqkVsc4/220.png",
+            "link": "https://i.ibb.co/twqkVsc4/220.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "home-9",
+            "status": "inherit",
+            "uploaded_to": 626,
+            "date": "2025-12-17 01:19:43",
+            "modified": "2025-12-17 01:19:43",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 1920,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home-300x169.png",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home-768x432.png",
+                "medium_large-width": 768,
+                "medium_large-height": 432,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home-1024x576.png",
+                "large-width": 1024,
+                "large-height": 576,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home-1536x864.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 864,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home.png",
+                "2048x2048-width": 1920,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "Tower Garage Doors was created to communicate a new generation of architectural garage door systems. The experience highlights precision engineering, premium materials, and an aesthetic designed to inspire architects and specifiers. The website reinforces how advanced framing, sealing, and structural performance can elevate architectural freedom and design possibilities.",
+        "date": "December 18, 2025",
+        "location": "Australia",
+        "process": [{
+            "name": "Discovery",
+            "duration": "6 hours",
+            "steps": [{
+                "name": "Information Architecture"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Research"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "30 hours",
+            "steps": [{
+                "name": "Competitor Analysis"
+            }, {
+                "name": "Hypothesis Building"
+            }, {
+                "name": "Interaction Flow"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "40 hours",
+            "steps": [{
+                "name": "Prototype Animations"
+            }, {
+                "name": "Interactive Wireframes"
+            }, {
+                "name": "Moodboard & Visual Direction"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/12.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Specifications1-scaled.jpg", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Specifications-scaled.jpg", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Home.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Hom2e.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Galler2y-scaled.jpg", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/about-us-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/1223.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/322e.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/231png.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/231.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/23.png"],
+        "challenge": "The key challenge was presenting a highly technical product in a way that feels refined and visually compelling without losing clarity. We needed to balance detailed engineering features with a smooth narrative that architects, designers, and clients can explore effortlessly.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/collage.png",
+        "impact": "The result is a premium digital presence that strengthens the Tower brand\u2019s perception in the architecture and design space. The experience positions the TA8\u2122 System as both technically superior and aspirational, helping to bridge product innovation with user inspiration and confidence.",
+        "video": false,
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/tower-garage-door-1-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/tower-garage-door-2-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/tower-garage-door-3-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/tower-garage-door-4-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/tower-garage-door-411-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/tower-garage-door-441-1.png"],
+        "techs": [{
+            "value": "blender",
+            "label": "Blender"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }, {
+            "value": "photoshop",
+            "label": "Photoshop"
+        }, {
+            "value": "illustrator",
+            "label": "Illustrator"
+        }, {
+            "value": "three_js",
+            "label": "Three.js"
+        }, {
+            "value": "webgl",
+            "label": "WebGL"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/626",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/652"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/651"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/650"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/649"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/648"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/647"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/627"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/628"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/629"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/630"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/631"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/632"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/634"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/635"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/636"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/637"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/638"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/639"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/640"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=626"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 606,
+    "date": "2025-12-17T00:24:10",
+    "date_gmt": "2025-12-17T00:24:10",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=606"
+    },
+    "modified": "2025-12-17T00:24:10",
+    "modified_gmt": "2025-12-17T00:24:10",
+    "slug": "uptown",
+    "status": "publish",
+    "type": "projects",
+    "title": {
+        "rendered": "Designed To Care"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-606", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "CARE"
+        }, {
+            "value": "2",
+            "label": "TRUST"
+        }], 
+        "projectLink": "https:\/\/www.uptown.ae",
+        "image": {
+            "ID": 612,
+            "id": 612,
+            "title": "hero section",
+            "filename": "hero-section.png",
+            "filesize": 2104565,
+            "url": "https://i.ibb.co/LXNMF4d1/221.png",
+            "alt": "https://i.ibb.co/LXNMF4d1/221.png",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "hero-section",
+            "status": "inherit",
+            "uploaded_to": 606,
+            "date": "2025-12-16 19:44:03",
+            "modified": "2025-12-16 19:44:03",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 1920,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/hero-section-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/hero-section-300x169.png",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/hero-section-768x432.png",
+                "medium_large-width": 768,
+                "medium_large-height": 432,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/hero-section-1024x576.png",
+                "large-width": 1024,
+                "large-height": 576,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/hero-section-1536x864.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 864,
+                "2048x2048": "https://i.ibb.co/twqkVsc4/220.png",
+                "2048x2048-width": 1920,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "Uptown.ae was developed as a concept-driven website focused on immersive storytelling through motion design and spatial composition. The project combines strong visual direction, smooth transitions, and layered sections to communicate a premium architectural and design-focused brand. The experience is designed to feel fluid, modern, and intentional from the first interaction.",
+        "date": "December 2, 2025",
+        "location": " United Arab Emirates",
+        "process": [{
+            "name": "Discovery",
+            "duration": "4 hours",
+            "steps": [{
+                "name": "Information Architecture"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Research"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "12 hours",
+            "steps": [{
+                "name": "Competitor Analysis"
+            }, {
+                "name": "Hypothesis Building"
+            }, {
+                "name": "Interaction Flow"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "38 hours",
+            "steps": [{
+                "name": "Prototype Animations"
+            }, {
+                "name": "Interactive Wireframes"
+            }, {
+                "name": "Moodboard & Visual Direction"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/404.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Menu.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Why-choose-section.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/What-We-Do.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Our-experts-Single-page.png", "https://i.ibb.co/twqkVsc4/220.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Google-section.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Engineers-section.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Contact-Us.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/About-Us.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/About-Us-section.png"],
+        "challenge": "The key challenge was creating an immersive experience without relying on heavy 3D elements. Motion, layout, and pacing needed to carry the narrative while maintaining clarity and usability. Each section had to feel connected, guiding the user naturally through the brand\u2019s vision without overwhelming them or compromising performance.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/collage-uptown.png",
+        "impact": "The result is a refined digital experience that demonstrates how motion design and immersive layouts can elevate brand presence. Uptown.ae shows how thoughtful interaction, strong visual hierarchy, and subtle animation can create an engaging and memorable website that feels premium, confident, and contemporary.",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/2025-12-16-20-14-32.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/404-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/About-Us-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Contact-Us-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Homepage.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Menu-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/Projects.png"],
+        "techs": [{
+            "value": "react",
+            "label": "React"
+        }, {
+            "value": "blender",
+            "label": "Blender"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }, {
+            "value": "render",
+            "label": "Render"
+        }, {
+            "value": "three_js",
+            "label": "Three.js"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/606",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/625"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/624"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/623"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/622"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/621"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/620"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/607"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/608"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/609"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/610"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/611"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/612"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/613"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/614"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/615"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/616"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/617"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=606"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 592,
+    "date": "2025-12-16T23:17:53",
+    "date_gmt": "2025-12-16T23:17:53",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=592"
+    },
+    "modified": "2025-12-17T01:38:04",
+    "modified_gmt": "2025-12-17T01:38:04",
+    "slug": "3d-showroom",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/3d-showroom\/",
+    "title": {
+        "rendered": "Living With YUB"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-592", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "HOME"
+        }, {
+            "value": "2",
+            "label": "SAFETY"
+        }, {
+            "value": "3",
+            "label": "AI"
+        }],
+        "projectLink": "https:\/\/astonmartin.mdxpreview.xyz",
+        "image": {
+            "ID": 594,
+            "id": 594,
+            "title": "image_2025-12-16_150442306",
+            "filename": "image_2025-12-16_150442306-scaled.png",
+            "filesize": 932312,
+            "url": "https://i.ibb.co/XZ9YdRSL/222.png",
+            "link": "https://i.ibb.co/XZ9YdRSL/222.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "image_2025-12-16_150442306",
+            "status": "inherit",
+            "uploaded_to": 592,
+            "date": "2025-12-16 19:04:41",
+            "modified": "2025-12-16 19:04:41",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 2560,
+            "height": 1444,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/image_2025-12-16_150442306-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/image_2025-12-16_150442306-300x169.png",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/image_2025-12-16_150442306-768x433.png",
+                "medium_large-width": 768,
+                "medium_large-height": 433,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/image_2025-12-16_150442306-1024x578.png",
+                "large-width": 1024,
+                "large-height": 578,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/image_2025-12-16_150442306-1536x867.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 867,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/image_2025-12-16_150442306-2048x1155.png",
+                "2048x2048-width": 2048,
+                "2048x2048-height": 1155
+            }
+        },
+        "overview": "This project explores a conceptual 3D showroom designed to showcase a vehicle in an immersive, cinematic environment. The experience is fully interactive and allows users to customize the car\u2019s color in real time, creating a seamless blend between visual storytelling and user control. The goal was not to sell a product directly, but to demonstrate how digital showrooms can elevate brand perception through experience-driven design.",
+        "date": "December 6, 2025",
+        "location": "United States",
+        "process": [{
+            "name": "Discovery",
+            "duration": "4 hours",
+            "steps": [{
+                "name": "Information Architecture"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Research"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "7 hours",
+            "steps": [{
+                "name": "Competitor Analysis"
+            }, {
+                "name": "Hypothesis Building"
+            }, {
+                "name": "3D Interaction Flow"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "9 hours",
+            "steps": [{
+                "name": "Prototype Animations"
+            }, {
+                "name": "Interactive 3D Wireframes"
+            }, {
+                "name": "Moodboard & Visual Direction"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/3d-showroom1-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/showroom2-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/shorrom1-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/showroom1-scaled.png"],
+        "challenge": "The main challenge was achieving a balance between visual realism and real-time performance. The environment needed to feel atmospheric and premium while remaining responsive in the browser. Additionally, the color controller had to feel intuitive and immediate, without breaking immersion or distracting from the overall scene.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/3d-showroom.png",
+        "impact": "The result is a compelling proof of concept that highlights how 3D, interactivity, and thoughtful UX can transform traditional product presentation. This showroom demonstrates the potential of web-based 3D experiences as powerful tools for storytelling, brand differentiation, and future-facing digital showcases.",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/showroom.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/3d-showroom-mobile.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/3d-showroom-mobile-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/3d-showroom-12.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/12\/3d-showroom-122.png"],
+        "techs": [{
+            "value": "blender",
+            "label": "Blender"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }, {
+            "value": "render",
+            "label": "Render"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/592",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/604"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/603"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/602"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/601"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/600"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/599"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/598"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/597"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=592"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 165,
+    "date": "2025-12-16T20:37:14",
+    "date_gmt": "2025-12-16T20:37:14",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=165"
+    },
+    "modified": "2025-12-17T01:37:20",
+    "modified_gmt": "2025-12-17T01:37:20",
+    "slug": "cirus",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/cirus\/",
+    "title": {
+        "rendered": "Designed To Care"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-165", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "CARE"
+        }, {
+            "value": "2",
+            "label": "TRUST"
+        }, {
+            "value": "3",
+            "label": "PRIVACY"
+        }],
+        "projectLink": "https:\/\/cirus.mdxpreview.xyz",
+        "image": {
+            "ID": 174,
+            "id": 174,
+            "title": "Home",
+            "filename": "Home.png",
+            "filesize": 1328070,
+            "url": "https://i.ibb.co/1VsB2tk/223.png",
+            "link": "https://i.ibb.co/1VsB2tk/223.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "home-2",
+            "status": "inherit",
+            "uploaded_to": 165,
+            "date": "2025-06-30 20:18:54",
+            "modified": "2025-06-30 20:18:54",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 1920,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home-300x169.png",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home-768x432.png",
+                "medium_large-width": 768,
+                "medium_large-height": 432,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home-1024x576.png",
+                "large-width": 1024,
+                "large-height": 576,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home-1536x864.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 864,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home.png",
+                "2048x2048-width": 1920,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "Cirus Foundation came to us with a bold vision: to reimagine the internet economy around the individual. In a world where user data powers billion-dollar platforms, Cirus flips the script\u2014giving users control over their data and a way to earn from it.",
+        "date": "February 2, 2024",
+        "location": "United states",
+        "process": [{
+            "name": "Discovery",
+            "duration": "10 hours",
+            "steps": [{
+                "name": "Product research"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Information Architecture"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "20 hours",
+            "steps": [{
+                "name": "Strategic storytelling"
+            }, {
+                "name": "Positioning hypothesis:"
+            }, {
+                "name": "Visual tone"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "120 hours",
+            "steps": [{
+                "name": "Custom illustrations"
+            }, {
+                "name": "Moodboard "
+            }, {
+                "name": "High-fidelity "
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/212png.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/232.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/6543png.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/6554.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/7865.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Abo2ut.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/About.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Hom2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Home.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/4.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/6.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/52.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/212.png"],
+        "challenge": "Cirus needed to introduce a complex concept\u2014earning from your digital self\u2014in a way that felt intuitive, empowering, and emotionally resonant. They weren\u2019t just launching a product. They were building a movement.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/collage-2.png",
+        "impact": "The new Cirus experience redefined how people connect with the concept of digital ownership. What once felt abstract and technical now feels human, accessible, and empowering. Users are no longer just learning about blockchain\u2014they're feeling its potential. From clearer messaging to an interface that invites interaction without intimidation, the site has become a launchpad for deeper engagement, broader trust, and brand advocacy. Most importantly, it reflects what Cirus stands for: putting value\u2014and power\u2014back into the hands of people.",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/03.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/2-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/3-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/4-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/7.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/23-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/24.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/423.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/A23bout.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-6.png"],
+        "techs": [{
+            "value": "gsap",
+            "label": "GSAP"
+        }, {
+            "value": "react",
+            "label": "React"
+        }, {
+            "value": "blender",
+            "label": "Blender"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }, {
+            "value": "photoshop",
+            "label": "Photoshop"
+        }, {
+            "value": "illustrator",
+            "label": "Illustrator"
+        }, {
+            "value": "three_js",
+            "label": "Three.js"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/165",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/189"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/188"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/187"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/186"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/185"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/184"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/182"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/181"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/180"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/179"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/178"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/177"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/176"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/175"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/174"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/173"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/172"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/171"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/170"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/169"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/168"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/167"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/166"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=165"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 87,
+    "date": "2025-12-16T18:40:14",
+    "date_gmt": "2025-12-16T18:40:14",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=87"
+    },
+    "modified": "2025-12-17T01:37:05",
+    "modified_gmt": "2025-12-17T01:37:05",
+    "slug": "flight-path",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/flight-path\/",
+    "title": {
+        "rendered": "YUB Core"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-87", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "CARE"
+        }, {
+            "value": "2",
+            "label": "TRUST"
+        }, {
+            "value": "3",
+            "label": "PRIVACY"
+        }],
+        "projectLink": "https:\/\/flightpath-eight.vercel.app",
+        "image": {
+            "ID": 92,
+            "id": 92,
+            "title": "project-1",
+            "filesize": 64584,
+            "url": "https://i.ibb.co/7xFd3Gfx/224.png",
+            "link": "https://i.ibb.co/7xFd3Gfx/224.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "project-1",
+            "status": "inherit",
+            "uploaded_to": 87,
+            "date": "2025-06-26 16:45:26",
+            "modified": "2025-06-26 16:45:26",
+            "menu_order": 0,
+            "mime_type": "image\/webp",
+            "type": "image",
+            "subtype": "webp",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 1920,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-1-150x150.webp",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-1-300x169.webp",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-1-768x432.webp",
+                "medium_large-width": 768,
+                "medium_large-height": 432,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-1-1024x576.webp",
+                "large-width": 1024,
+                "large-height": 576,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-1-1536x864.webp",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 864,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-1-150x150.webp",
+                "2048x2048-width": 1920,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "The First Golf Tee Scientifically Proven to Increase Distance and Accuracy Flightpath is the world's most advanced tournament-legal tee, delivering superior distance, accuracy, and durability compared to standard golf tees.",
+        "date": "June 11, 2025",
+        "location": "United States",
+        "process": [{
+            "name": "Strategy",
+            "duration": "10 hours",
+            "steps": [{
+                "name": "Ideation Stage"
+            }, {
+                "name": "Hypothesis"
+            }, {
+                "name": "Competitor analysis"
+            }]
+        }, {
+            "name": "Discovery",
+            "duration": "30 hours",
+            "steps": [{
+                "name": "Research"
+            }, {
+                "name": "Userpersona"
+            }, {
+                "name": "Information Architecture"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "50 hours",
+            "steps": [{
+                "name": "Moodboard"
+            }, {
+                "name": "UX design"
+            }, {
+                "name": "Wireframe"
+            }, {
+                "name": "Design system"
+            }, {
+                "name": "3D animation"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-slider-4.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-slider-1.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-slider-2.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-slider-3.webp"],
+        "challenge": "Golfers demand performance, precision, and longevity from their gear. However, traditional golf tees often fall short when it comes to combining function with elegance. Flightpath Golf sought to create a tee that would elevate the game by offering a premium product that delivers not only in performance but also in style and durability.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-2.webp",
+        "impact": "Flightpath Golf has revolutionized the golf industry by introducing a product that combines luxury with precision. Golfers worldwide now have access to a tee that enhances their game, both in performance and style. With its strong foundation in craftsmanship and innovation, Flightpath Golf continues to set new standards in the industry.",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-video.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-swiper-1.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-swiper-2.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-swiper-3.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-swiper-4.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-swiper-5.webp", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/project-swiper-6.webp"],
+        "techs": [{
+            "value": "gsap",
+            "label": "GSAP"
+        }, {
+            "value": "react",
+            "label": "React"
+        }, {
+            "value": "illustrator",
+            "label": "Illustrator"
+        }, {
+            "value": "after_effects",
+            "label": "After Effects"
+        }, {
+            "value": "three_js",
+            "label": "Three.js"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/87",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/104"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/103"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/102"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/101"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/100"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/99"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/96"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/95"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/94"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/93"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=87"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 122,
+    "date": "2025-12-16T13:56:53",
+    "date_gmt": "2025-12-16T13:56:53",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=122"
+    },
+    "modified": "2025-12-17T01:37:14",
+    "modified_gmt": "2025-12-17T01:37:14",
+    "slug": "arturos",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/arturos\/",
+    "title": {
+        "rendered": "YUB Living"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-122", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "HOME"
+        }, {
+            "value": "2",
+            "label": "SAFETY"
+        },{
+            "value":"3",
+            "label":"AI"
+        }],
+        "projectLink": "https:\/\/www.arturos.com.ve",
+        "image": {
+            "ID": 130,
+            "id": 130,
+            "title": "Homepage",
+            "filename": "Homepage-2.png",
+            "filesize": 962649,
+            "url": "https://i.ibb.co/7JpDDsVV/225.png",
+            "link": "https://i.ibb.co/7JpDDsVV/225.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "homepage-3",
+            "status": "inherit",
+            "uploaded_to": 122,
+            "date": "2025-06-28 13:31:29",
+            "modified": "2025-06-28 13:31:29",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 1920,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2-300x169.png",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2-768x432.png",
+                "medium_large-width": 768,
+                "medium_large-height": 432,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2-1024x576.png",
+                "large-width": 1024,
+                "large-height": 576,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2-1536x864.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 864,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2.png",
+                "2048x2048-width": 1920,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "Arturo\u2019s is one of Venezuela\u2019s most iconic fast-food franchises, with a legacy of flavor and tradition spanning generations. As the brand continues to evolve, Arturo\u2019s needed a digital platform that respected its heritage while embracing modern design standards. Our agency was chosen to create a website that would be intuitive to navigate, visually aligned with the brand\u2019s identity, and fully optimized for today\u2019s users.",
+        "date": "February 5, 2025",
+        "location": "Venezuela",
+        "process": [{
+            "name": "Discovery",
+            "duration": "20 hours",
+            "steps": [{
+                "name": "Research"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Information Architecture"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "10 hours",
+            "steps": [{
+                "name": "Hypothesis"
+            }, {
+                "name": "Competitor Analysis"
+            }, {
+                "name": "Ideation Stage"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "100 hours",
+            "steps": [{
+                "name": "Moodboard"
+            }, {
+                "name": "Wireframe"
+            }, {
+                "name": "Design System"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Sobre-nosotro32s.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Preloader.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage34.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-marcopolo23.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-marcopolo.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepage-marcopol2o.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/Homepa23ge.png"],
+        "challenge": "The primary challenge was to design a website that felt familiar to loyal customers, yet modern and efficient for new users. Arturo\u2019s brand is bold, colorful, and nostalgic\u2014so the website had to reflect those values without feeling outdated or overly busy. Another key requirement was ensuring smooth navigation across devices while maintaining brand consistency.\r\n\r\n",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/collage-1.png",
+        "impact": "The redesigned site brought Arturo\u2019s into the modern digital space while preserving its cultural essence. Website traffic increased organically after launch, with users spending more time exploring menu items and store locations. Arturo\u2019s internal marketing team now has greater control over content updates, enabling them to react faster to campaigns and promotions",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/01-5.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-14.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-16.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-18.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-21.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-5.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-15.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/06\/iPhone-13-mini-4.png"],
+        "techs": [{
+            "value": "gsap",
+            "label": "GSAP"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/122",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/141"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/144"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/142"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/147"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/146"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/145"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/143"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/125"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/127"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/128"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/129"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/130"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/131"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/132"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/133"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/134"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=122"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 545,
+    "date": "2025-08-13T02:28:47",
+    "date_gmt": "2025-08-13T02:28:47",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=545"
+    },
+    "modified": "2025-08-13T02:31:03",
+    "modified_gmt": "2025-08-13T02:31:03",
+    "slug": "ceevue",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/ceevue\/",
+    "title": {
+        "rendered": "YUB Interface"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-545", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "CARE"
+        }, {
+            "value": "2",
+            "label": "TRUST"
+        }, {
+            "value": "3",
+            "label": "PRIVACY"
+        }],
+        "projectLink": "https:\/\/ceevue.mdxpreview.xyz",
+        "image": {
+            "ID": 575,
+            "id": 575,
+            "title": "ceevvue",
+            "filename": "ceevvue.png",
+            "filesize": 390402,
+            "url": "https://i.ibb.co/Fqht0YS7/226.png",
+            "link": "https://i.ibb.co/Fqht0YS7/226.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "ceevvue",
+            "status": "inherit",
+            "uploaded_to": 545,
+            "date": "2025-08-13 02:30:59",
+            "modified": "2025-08-13 02:30:59",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 1920,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/ceevvue-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/ceevvue-300x169.png",
+                "medium-width": 300,
+                "medium-height": 169,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/ceevvue-768x432.png",
+                "medium_large-width": 768,
+                "medium_large-height": 432,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/ceevvue-1024x576.png",
+                "large-width": 1024,
+                "large-height": 576,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/ceevvue-1536x864.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 864,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/ceevvue.png",
+                "2048x2048-width": 1920,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "Ceevue set out to redefine the way remote teams connect, aiming to deliver a premium, next-level video conferencing experience that went far beyond the standard virtual meeting. Our agency partnered with them to bring this vision to life \u2014 crafting a sleek, cinematic web presence that not only showcased their cutting-edge technology but also mirrored the sophistication and quality of their product. From concept to launch, we handled the complete design, development, and 3D implementation, ensuring every interaction on the site felt intuitive, immersive, and true to the CeeVue brand.\r\n\r\n",
+        "date": "February 5, 2025",
+        "location": "United States",
+        "process": [{
+            "name": "Discovery",
+            "duration": "4 hours",
+            "steps": [{
+                "name": "Information Architecture"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Research"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "30 hours",
+            "steps": [{
+                "name": "Competitor Analysis"
+            }, {
+                "name": "Hypothesis Building"
+            }, {
+                "name": "3D Interaction Flow"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "140 hours",
+            "steps": [{
+                "name": "Prototype Animations"
+            }, {
+                "name": "Interactive 3D Wireframes"
+            }, {
+                "name": "Moodboard & Visual Direction"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-3.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-4.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-5.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-6.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-7.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-8.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-9.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage-10.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/About-Us.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-41.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/home-1-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/homepage.png"],
+        "challenge": "The primary challenge was to communicate Ceevue\u2019s unique value proposition \u2014 \u201cReady to Meet Differently?\u201d \u2014 in a way that instantly resonated with visitors. This meant building a digital experience that felt as innovative as their platform itself, avoiding the flat, predictable layouts typical in the conferencing space. We needed to blend high-end aesthetics with flawless functionality, using visual storytelling and dynamic 3D elements to reflect the brand\u2019s forward-thinking approach. All of this had to be achieved while maintaining lightning-fast load times and a smooth user experience across devices.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/collage-1.png",
+        "impact": "The final website delivered a highly immersive first impression, immediately setting Ceevue apart from competitors. Visitors are greeted with a striking visual identity and smooth, interactive flow that communicates innovation and trust. The combination of refined UI, strategic 3D touches, and seamless responsiveness elevated CeeVue\u2019s brand presence, helping position them as a leader in the next generation of remote meeting solutions. Post-launch, the platform\u2019s web traffic engagement increased significantly, with users spending more time exploring and requesting demos \u2014 a direct reflection of the site\u2019s ability to capture attention and drive action.\r\n\r\n",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/home.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-6.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-7.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-15.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-16.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-21.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-22.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-27.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-33.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-52.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/iPhone-13-mini-1.png"],
+        "techs": [{
+            "value": "gsap",
+            "label": "GSAP"
+        }, {
+            "value": "react",
+            "label": "React"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/545",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/573"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/572"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/571"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/570"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/569"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/568"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/567"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/566"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/565"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/564"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/563"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/562"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/560"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/556"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/554"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/553"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/552"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/551"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/550"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/549"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/548"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/547"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/546"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=545"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 522,
+    "date": "2025-08-13T02:01:49",
+    "date_gmt": "2025-08-13T02:01:49",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=522"
+    },
+    "modified": "2025-10-20T18:02:49",
+    "modified_gmt": "2025-10-20T18:02:49",
+    "slug": "73-strings",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/73-strings\/",
+    "title": {
+        "rendered": "YUB System"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-522", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "CARE "
+        }, {
+            "value": "2",
+            "label": "TRUST"
+        }, {
+            "value": "3",
+            "label": "PRIVACY"
+        }],
+        "projectLink": "https:\/\/73-strings-admin-backend.up.railway.app\/",
+        "image": {
+            "ID": 528,
+            "id": 528,
+            "title": "Screenshot_1",
+            "filename": "Screenshot_1-scaled.png",
+            "filesize": 1249853,
+            "url": "https://i.ibb.co/s9bz0TRv/227.png",
+            "link": "https://i.ibb.co/s9bz0TRv/227.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "screenshot_1",
+            "status": "inherit",
+            "uploaded_to": 522,
+            "date": "2025-08-13 00:45:03",
+            "modified": "2025-08-13 00:45:03",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 2560,
+            "height": 1238,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-300x145.png",
+                "medium-width": 300,
+                "medium-height": 145,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-768x371.png",
+                "medium_large-width": 768,
+                "medium_large-height": 371,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-1024x495.png",
+                "large-width": 1024,
+                "large-height": 495,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-1536x743.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 743,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-2048x991.png",
+                "2048x2048-width": 2048,
+                "2048x2048-height": 991
+            }
+        },
+        "overview": "73 Strings Engineering is reshaping the financial technology landscape by building the world\u2019s largest valuation and monitoring platform for illiquid assets. They approached us with a clear vision: create an engaging, modern, and highly interactive web presence that reflects both their technical sophistication and industry leadership. Our role was to bring this vision to life\u2014merging sleek UI\/UX design with seamless development and an immersive 3D experience.",
+        "date": "July 2, 2025",
+        "location": "Saudi Arabia",
+        "process": [{
+            "name": "Discovery",
+            "duration": "5 hours",
+            "steps": [{
+                "name": "Research"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Information Architecture"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "55 hours",
+            "steps": [{
+                "name": "3D Interaction Flow"
+            }, {
+                "name": "Hypothesis Building"
+            }, {
+                "name": "Competitor Analysis"
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "200 hours",
+            "steps": [{
+                "name": "Moodboard & Visual Direction"
+            }, {
+                "name": "Interactive 3D Wireframes"
+            }, {
+                "name": "Prototype Animations"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-4273212430.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-4273214303.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-4273214330.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-4273231430.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-42237321424.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Screenshot_1-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/40423.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Culture2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Culture23.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-23.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-427321430.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Frame-4223212430.png"],
+        "challenge": "The challenge with 73 Strings was multi-layered. They operate in a niche industry where their platform\u2019s complexity could easily overwhelm new visitors if not presented clearly. At the same time, their audience consists of high-level professionals who expect precision, sophistication, and credibility from every interaction. ",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/collage.png",
+        "impact": "The final result elevated 73 Strings Engineering\u2019s brand presence to match the scale of their ambitions. Visitors are greeted with an immediate sense of innovation and authority, while the clear structure and interactive elements encourage deeper exploration of their platform and services. ",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/0812-32.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Home2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Menu.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Home.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Cultur2e.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Blog4.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/Blog2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/About-Us1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/08\/404.png"],
+        "techs": [{
+            "value": "gsap",
+            "label": "GSAP"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }, {
+            "value": "three_js",
+            "label": "Three.js"
+        }, {
+            "value": "vanilla",
+            "label": "Vanilla.Js"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/522",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/543"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/536"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/537"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/538"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/539"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/540"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/542"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/541"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/535"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/534"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/533"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/532"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/531"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/529"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/528"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/527"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/526"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/525"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/524"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/523"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=522"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 452,
+    "date": "2025-07-07T04:12:29",
+    "date_gmt": "2025-07-07T04:12:29",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=452"
+    },
+    "modified": "2025-07-14T23:31:45",
+    "modified_gmt": "2025-07-14T23:31:45",
+    "slug": "fume-vape",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/fume-vape\/",
+    "title": {
+        "rendered": "YUB Form"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-452", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "3",
+            "label": "CARE"
+        }],
+        "projectLink": "",
+        "image": {
+            "ID": 459,
+            "id": 459,
+            "title": "121213",
+            "filename": "121213.png",
+            "filesize": 2440829,
+            "url": "https://i.ibb.co/VWqL4ps7/228.png",
+            "link": "https://i.ibb.co/VWqL4ps7/228.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "121213",
+            "status": "inherit",
+            "uploaded_to": 452,
+            "date": "2025-07-07 02:55:48",
+            "modified": "2025-07-07 02:55:48",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 2046,
+            "height": 1080,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213-300x158.png",
+                "medium-width": 300,
+                "medium-height": 158,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213-768x405.png",
+                "medium_large-width": 768,
+                "medium_large-height": 405,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213-1024x541.png",
+                "large-width": 1024,
+                "large-height": 541,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213-1536x811.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 811,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213.png",
+                "2048x2048-width": 2046,
+                "2048x2048-height": 1080
+            }
+        },
+        "overview": "Fume approached us with a bold vision: to elevate their product marketing with stunning 3D visuals that would resonate across digital platforms. Their goal was clear\u2014create a premium, futuristic feel for their line of vapes and energy drinks, ensuring each product stood out in a saturated market. Our team took on the challenge of designing multiple 3D assets that not only showcased the unique design of their products but also set the tone for a sleek, modern brand aesthetic. \r\n\r\n\r\n",
+        "date": "April 4, 2024",
+        "location": "United states",
+        "process": [{
+            "name": "Concept",
+            "duration": "6 hours",
+            "steps": [{
+                "name": "Product Visualization"
+            }, {
+                "name": "Creative Direction"
+            }, {
+                "name": "Brand Storytelling"
+            }]
+        }, {
+            "name": "Production",
+            "duration": "50 hours",
+            "steps": [{
+                "name": "Cinematic Animation"
+            }, {
+                "name": "Texturing & Lighting"
+            }, {
+                "name": "3D Modeling"
+            }]
+        }, {
+            "name": "Delivery",
+            "duration": "15 hours",
+            "steps": [{
+                "name": "Marketing Campaign Assets"
+            }, {
+                "name": "Social Media Reels"
+            }, {
+                "name": "High-Res Renders"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/65-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/5-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/4-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/3-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/2-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/1-2.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/213123222-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/2131232-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/212121-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/121213-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/23221-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/21332-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/3123-1.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/2321-1.png"],
+        "challenge": "Fume\u2019s product range features diverse designs and vibrant flavors, each requiring a distinct identity while staying cohesive under one brand. The challenge was to: Highlight the premium nature of their devices in a way that feels aspirational and futuristic. Showcase multiple products (vape devices, energy drinks) with unique 3D environments tailored to each flavor or series. Create high-quality renders and animations that would work across platforms\u2014from Instagram reels to website hero banners.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/collage-7.png",
+        "impact": "The 3D visual assets we created gave Fume a bold and distinctive presence across digital platforms. By blending hyper-realistic product renders with cinematic environments, we helped transform their marketing into an immersive brand experience. These assets became the centerpiece of their campaigns, driving higher engagement on social media and reinforcing Fume\u2019s image as a forward-thinking, premium brand. The dynamic visuals not only showcased their products in a fresh, modern way but also provided versatile content for ads, websites, and packaging.",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/Main-Fume.mp4",
+        "carouselimages": false,
+        "techs": [{
+            "value": "blender",
+            "label": "Blender"
+        }, {
+            "value": "after_effects",
+            "label": "After Effects"
+        }],
+        "keywords": "fume vape, 3d, design, fume, web"
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/452",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/468"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/469"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/470"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/471"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/472"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/474"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/475"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/476"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/477"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/478"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/479"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/480"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/481"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/482"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=452"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}, {
+    "id": 427,
+    "date": "2025-07-07T00:10:15",
+    "date_gmt": "2025-07-07T00:10:15",
+    "guid": {
+        "rendered": "https:\/\/admin.mdx.so\/?post_type=projects&#038;p=427"
+    },
+    "modified": "2025-08-19T15:47:57",
+    "modified_gmt": "2025-08-19T15:47:57",
+    "slug": "munity",
+    "status": "publish",
+    "type": "projects",
+    "link": "https:\/\/admin.mdx.so\/projects\/munity\/",
+    "title": {
+        "rendered": "YUB Network"
+    },
+    "featured_media": 0,
+    "template": "",
+    "class_list": ["post-427", "projects", "type-projects", "status-publish", "hentry"],
+    "acf": {
+        "services": [{
+            "value": "1",
+            "label": "YUB Network"
+        }, {
+            "value": "2",
+            "label": "TRUST"
+        }, {
+            "value": "3",
+            "label": "PRIVACY"
+        }],
+        "projectLink": "https:\/\/munity.mdxpreview.xyz",
+        "image": {
+            "ID": 450,
+            "id": 450,
+            "title": "munity main",
+            "filename": "munity-main-scaled.png",
+            "filesize": 2091791,
+            "url": "https://i.ibb.co/9CyYwxq/229.png",
+            "link": "https://i.ibb.co/9CyYwxq/229.png",
+            "alt": "",
+            "author": "1",
+            "description": "",
+            "caption": "",
+            "name": "munity-main",
+            "status": "inherit",
+            "uploaded_to": 427,
+            "date": "2025-07-07 00:11:31",
+            "modified": "2025-07-07 00:11:31",
+            "menu_order": 0,
+            "mime_type": "image\/png",
+            "type": "image",
+            "subtype": "png",
+            "icon": "https:\/\/admin.mdx.so\/wp-includes\/images\/media\/default.png",
+            "width": 2560,
+            "height": 1286,
+            "sizes": {
+                "thumbnail": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/munity-main-150x150.png",
+                "thumbnail-width": 150,
+                "thumbnail-height": 150,
+                "medium": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/munity-main-300x151.png",
+                "medium-width": 300,
+                "medium-height": 151,
+                "medium_large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/munity-main-768x386.png",
+                "medium_large-width": 768,
+                "medium_large-height": 386,
+                "large": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/munity-main-1024x515.png",
+                "large-width": 1024,
+                "large-height": 515,
+                "1536x1536": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/munity-main-1536x772.png",
+                "1536x1536-width": 1536,
+                "1536x1536-height": 772,
+                "2048x2048": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/munity-main-2048x1029.png",
+                "2048x2048-width": 2048,
+                "2048x2048-height": 1029
+            }
+        },
+        "overview": "Munity is redefining the relationship between creators and their communities through blockchain-powered tools and immersive digital experiences. Designed for musicians, creators, and community leaders, Munity offers a decentralized platform that blends privacy, self-governance, and token-gated ecosystems. Marcelo Design X collaborated with Munity to create a cutting-edge digital space where technology meets art, delivering an immersive web experience with interactive 3D environments.",
+        "date": "April 11, 2024",
+        "location": "United States",
+        "process": [{
+            "name": "Discovery",
+            "duration": "5 hours",
+            "steps": [{
+                "name": "Information Architecture"
+            }, {
+                "name": "User Persona"
+            }, {
+                "name": "Research"
+            }]
+        }, {
+            "name": "Strategy",
+            "duration": "40 hours",
+            "steps": [{
+                "name": "Competitor Analysis"
+            }, {
+                "name": "Hypothesis Building"
+            }, {
+                "name": "3D Interaction Flow "
+            }]
+        }, {
+            "name": "Solution",
+            "duration": "150 hours",
+            "steps": [{
+                "name": "Prototype Animations"
+            }, {
+                "name": "Interactive 3D Wireframes"
+            }, {
+                "name": "Moodboard & Visual Direction"
+            }]
+        }],
+        "conceptsImages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-57-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-58-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-59-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-60-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-64-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-63-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-62-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-61-scaled.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/image-526-scaled.png"],
+        "challenge": "Munity aimed to stand out in the competitive landscape of creator-focused platforms by offering more than just utility\u2014it needed an emotional connection, a sense of belonging, and an interface that felt futuristic yet intuitive.",
+        "collage": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/collage-6.png",
+        "impact": "The new Munity platform delivers more than just functionality\u2014it creates an immersive digital environment that reflects the ethos of decentralization.",
+        "video": "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/0706-2.mp4",
+        "carouselimages": ["https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2262.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2251.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2252.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2253.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2254.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2255.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2257.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2258.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2259.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2260.png", "https:\/\/admin.mdx.so\/wp-content\/uploads\/2025\/07\/IMG_2261.png"],
+        "techs": [{
+            "value": "blender",
+            "label": "Blender"
+        }, {
+            "value": "figma",
+            "label": "Figma"
+        }, {
+            "value": "illustrator",
+            "label": "Illustrator"
+        }, {
+            "value": "after_effects",
+            "label": "After Effects"
+        }, {
+            "value": "three_js",
+            "label": "Three.js"
+        }],
+        "keywords": ""
+    },
+    "_links": {
+        "self": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects\/427",
+            "targetHints": {
+                "allow": ["GET"]
+            }
+        }],
+        "collection": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/projects"
+        }],
+        "about": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/types\/projects"
+        }],
+        "acf:attachment": [{
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/448"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/447"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/446"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/445"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/444"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/443"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/442"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/441"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/440"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/439"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/438"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/485"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/433"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/434"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/435"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/436"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/432"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/431"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/430"
+        }, {
+            "embeddable": true,
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media\/429"
+        }],
+        "wp:attachment": [{
+            "href": "https:\/\/admin.mdx.so\/wp-json\/wp\/v2\/media?parent=427"
+        }],
+        "curies": [{
+            "name": "wp",
+            "href": "https:\/\/api.w.org\/{rel}",
+            "templated": true
+        }]
+    }
+}]

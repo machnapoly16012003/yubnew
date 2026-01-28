@@ -1,0 +1,46 @@
+import os
+from elevenlabs import generate, set_api_key, voices
+from pydub import AudioSegment
+
+# ==== CONFIG ====
+API_KEY = "YOUR_ELEVENLABS_API_KEY"   # <-- điền API key ElevenLabs vào đây
+set_api_key(API_KEY)
+
+lyrics = """
+[Hook]
+Anh chỉ muốn sống bình yên, chẳng bon chen nhiều điều
+Nhưng tim lại lỡ thích em, nên chẳng thể ngồi yên được nữa
+Nếu mai này anh vẫn tay trắng, liệu em có đợi không?
+Hay sẽ bước bên ai khác, khi anh chưa kịp có gì trong tay
+
+[Verse 1]
+Có những tối anh ngồi nghĩ, một mình bên khói thuốc
+Thích em từ lúc nào, cũng chẳng nhớ rõ phút giây
+Anh thì chẳng có gì, ngoài đôi bàn tay
+Nỗi lo cơm áo cứ ép anh chạy ngày qua ngày
+"""
+
+# ==== Tạo vocal từ ElevenLabs ====
+audio_vocal = generate(
+    text=lyrics,
+    voice="Adam",    # giọng nam trầm, bạn có thể đổi sang "Antoni" hoặc "Josh"
+    model="eleven_multilingual_v2"
+)
+
+# Lưu vocal ra file
+with open("vocal.mp3", "wb") as f:
+    f.write(audio_vocal)
+
+# ==== Mix vocal với beat ====
+beat = AudioSegment.from_file("beat_audio.mp3")
+vocal = AudioSegment.from_file("vocal.mp3")
+
+# Chỉnh âm lượng (nếu vocal quá nhỏ/lớn)
+vocal = vocal + 5  # tăng vocal 5dB
+
+# Mix: ghép vocal lên beat
+final = beat.overlay(vocal)
+
+# Xuất ra file cuối
+final.export("final_song.mp3", format="mp3")
+print("✅ Done! File đã lưu: final_song.mp3")

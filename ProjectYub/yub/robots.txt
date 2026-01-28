@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /*/feed/
+Disallow: /*?feed=rss2
+Disallow: /?feed=rss2&p=
+Host: mdx.so
+
+Sitemap: https://mdx.so/sitemap.xml 
